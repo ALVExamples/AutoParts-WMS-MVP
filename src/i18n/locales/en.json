@@ -1,0 +1,439 @@
+{
+  "app": {
+    "name": "AutoParts WMS"
+  },
+  "menu": {
+    "dashboard": "Dashboard",
+    "products": "Products",
+    "documents": "Documents",
+    "references": "References",
+    "warehouse": "Warehouse",
+    "inventory": "Stocktaking"
+  },
+  "common": {
+    "loading": "Loading…",
+    "signOut": "Sign out",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "select": "Select…",
+    "save": "Save",
+    "notSpecified": "—",
+    "saving": "Saving…",
+    "close": "Close"
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "uk": "Ukrainian"
+  },
+  "theme": {
+    "toLight": "Switch to light theme",
+    "toDark": "Switch to dark theme"
+  },
+  "login": {
+    "subtitle": "Sign in to continue",
+    "username": "Username",
+    "password": "Password",
+    "submit": "Sign in",
+    "submitting": "Signing in…",
+    "invalidCredentials": "Invalid username or password."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "back": "Back to dashboard"
+  },
+  "errors": {
+    "network": "No connection to the server. Check that the backend is running.",
+    "forbidden": "You do not have permission to perform this action.",
+    "notFound": "The requested object was not found.",
+    "server": "Server error. Please try again later.",
+    "unknown": "Something went wrong.",
+    "boundary": {
+      "title": "Something went wrong",
+      "description": "This page failed to display. Try again or reload the page.",
+      "reload": "Reload page"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "products": "Products in the catalog",
+    "cells": "Storage cells",
+    "drafts": "Draft documents",
+    "stocktakings": "Active stocktakings",
+    "lowStock": {
+      "title": "Below minimum stock",
+      "open": "Show all",
+      "none": "All products are in sufficient stock.",
+      "count": "Products below the minimum: {{count}}"
+    }
+  },
+  "roles": {
+    "admin": "Administrator",
+    "manager": "Manager",
+    "storekeeper": "Storekeeper"
+  },
+  "forbidden": {
+    "title": "Access denied",
+    "description": "Your role does not have access to this page.",
+    "back": "Back to dashboard"
+  },
+  "table": {
+    "all": "All",
+    "empty": "No results.",
+    "retry": "Try again",
+    "rowsPerPage": "Rows per page",
+    "showing": "{{from}}–{{to}} of {{count}}",
+    "page": "Page {{page}} of {{pages}}",
+    "firstPage": "First page",
+    "previousPage": "Previous page",
+    "nextPage": "Next page",
+    "lastPage": "Last page"
+  },
+  "products": {
+    "searchPlaceholder": "Search by SKU, name, barcode or manufacturer",
+    "columns": {
+      "sku": "SKU",
+      "name": "Name",
+      "manufacturer": "Manufacturer",
+      "category": "Category",
+      "purchasePrice": "Purchase price",
+      "salePrice": "Sale price",
+      "status": "Status"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "add": "Add product",
+    "edit": "Edit",
+    "newTitle": "New product",
+    "editTitle": "Edit product",
+    "details": "Details",
+    "backToCatalog": "Back to catalog",
+    "backToProduct": "Back to product",
+    "saved": "Product saved.",
+    "deleted": "Product deleted.",
+    "deleteTitle": "Delete product?",
+    "deleteDescription": "“{{name}}” will be deleted permanently.",
+    "noDescription": "No description.",
+    "fields": {
+      "unit": "Unit",
+      "barcode": "Barcode",
+      "minStock": "Minimum stock",
+      "description": "Description"
+    },
+    "images": {
+      "title": "Photos",
+      "upload": "Upload photos",
+      "uploading": "Uploading…",
+      "uploaded": "Photos uploaded.",
+      "empty": "No photos yet.",
+      "alt": "{{name}}, photo {{number}}",
+      "delete": "Delete photo {{number}}",
+      "deleteTitle": "Delete photo?",
+      "deleteDescription": "The photo will be deleted permanently."
+    },
+    "characteristics": {
+      "title": "Characteristics",
+      "row": "Characteristic {{number}}",
+      "name": "Property",
+      "value": "Value",
+      "namePlaceholder": "e.g. Side",
+      "valuePlaceholder": "e.g. Front",
+      "add": "Add characteristic",
+      "remove": "Remove characteristic {{number}}",
+      "tooMany": "No more than 30 characteristics.",
+      "duplicate": "This characteristic is already listed."
+    }
+  },
+  "validation": {
+    "required": "This field is required.",
+    "tooLong": "The value is too long.",
+    "price": "Enter an amount, for example 120.50.",
+    "wholeNumber": "Enter a whole number.",
+    "salePriceBelowPurchase": "Sale price cannot be lower than purchase price.",
+    "phone": "Enter a valid phone number.",
+    "email": "Enter a valid e-mail.",
+    "edrpou": "The code must contain 8 or 10 digits.",
+    "percent": "Enter a percentage from 0 to 100.",
+    "zone": "Use 1–5 Latin letters or digits.",
+    "atLeastOne": "The value must be at least 1.",
+    "tooLarge": "The value is too large.",
+    "cellsLimit": "No more than 2000 cells at once."
+  },
+  "customerTypes": {
+    "person": "Person",
+    "service": "Car service"
+  },
+  "references": {
+    "searchPlaceholder": "Search…",
+    "actions": "Actions",
+    "editRow": "Edit {{name}}",
+    "deleteRow": "Delete {{name}}",
+    "saved": "Record saved.",
+    "deleted": "Record deleted.",
+    "deleteTitle": "Delete record?",
+    "deleteDescription": "“{{name}}” will be deleted permanently.",
+    "fields": {
+      "name": "Name",
+      "phone": "Phone",
+      "email": "E-mail",
+      "productsCount": "Products"
+    },
+    "categories": {
+      "title": "Categories",
+      "add": "Add category",
+      "newTitle": "New category",
+      "editTitle": "Edit category",
+      "parent": "Parent category",
+      "noParent": "No parent",
+      "children": "Subcategories"
+    },
+    "manufacturers": {
+      "title": "Manufacturers",
+      "add": "Add manufacturer",
+      "newTitle": "New manufacturer",
+      "editTitle": "Edit manufacturer",
+      "country": "Country"
+    },
+    "units": {
+      "title": "Units",
+      "add": "Add unit",
+      "newTitle": "New unit",
+      "editTitle": "Edit unit"
+    },
+    "suppliers": {
+      "title": "Suppliers",
+      "add": "Add supplier",
+      "newTitle": "New supplier",
+      "editTitle": "Edit supplier",
+      "edrpou": "EDRPOU code",
+      "currency": "Currency"
+    },
+    "customers": {
+      "title": "Customers",
+      "add": "Add customer",
+      "newTitle": "New customer",
+      "editTitle": "Edit customer",
+      "type": "Type",
+      "discount": "Discount, %"
+    }
+  },
+  "warehouse": {
+    "lowStock": "Below minimum",
+    "enoughStock": "Enough",
+    "fields": {
+      "warehouse": "Warehouse",
+      "address": "Address",
+      "cell": "Cell",
+      "zone": "Zone",
+      "rack": "Rack",
+      "shelf": "Shelf",
+      "position": "Position",
+      "quantity": "Quantity",
+      "reserved": "Reserved",
+      "available": "Available",
+      "inStock": "In stock"
+    },
+    "stock": {
+      "title": "Stock",
+      "searchPlaceholder": "SKU, name, barcode or cell…"
+    },
+    "cells": {
+      "title": "Cells",
+      "add": "Add cell",
+      "newTitle": "New cell",
+      "editTitle": "Edit cell"
+    },
+    "warehouses": {
+      "title": "Warehouses",
+      "add": "Add warehouse",
+      "newTitle": "New warehouse",
+      "editTitle": "Edit warehouse"
+    },
+    "generate": {
+      "open": "Generate cells",
+      "title": "Generate cells",
+      "description": "Creates every cell of the zone: racks × shelves × positions. Existing cells are kept.",
+      "racks": "Racks",
+      "shelves": "Shelves per rack",
+      "positions": "Positions per shelf",
+      "total": "Cells to create: {{total}}",
+      "submit": "Create cells",
+      "done": "Cells created: {{count}}"
+    },
+    "productStock": {
+      "title": "Where is it stored",
+      "empty": "Not in stock.",
+      "total": "Total"
+    },
+    "expiry": {
+      "title": "Expiry dates"
+    }
+  },
+  "documents": {
+    "new": "New document",
+    "searchPlaceholder": "Number, partner or comment…",
+    "lines": "Lines",
+    "line": "Line {{number}}",
+    "addLine": "Add line",
+    "removeLine": "Remove line {{number}}",
+    "saveDraft": "Save draft",
+    "saveAndPost": "Save and post",
+    "post": "Post",
+    "cancel": "Cancel document",
+    "print": "Print",
+    "backToList": "Back to documents",
+    "backToDocument": "Back to document",
+    "onlyDraftEditable": "Only a draft can be edited.",
+    "saved": "Draft saved.",
+    "posted": "Document posted.",
+    "cancelled": "Document cancelled.",
+    "deleted": "Document deleted.",
+    "paymentSaved": "Payment status saved.",
+    "confirmPost": "Post the document?",
+    "confirmCancel": "Cancel the document?",
+    "confirmDelete": "Delete the draft?",
+    "confirmDescription": "Document {{number}}. This cannot be undone.",
+    "types": {
+      "receipt": "Receipt",
+      "issue": "Issue",
+      "transfer": "Transfer",
+      "write_off": "Write-off",
+      "return_in": "Return from customer",
+      "return_out": "Return to supplier"
+    },
+    "statuses": {
+      "draft": "Draft",
+      "posted": "Posted",
+      "cancelled": "Cancelled"
+    },
+    "payment": {
+      "unpaid": "Unpaid",
+      "partial": "Partially paid",
+      "paid": "Paid"
+    },
+    "fields": {
+      "lineNumber": "No.",
+      "number": "Number",
+      "date": "Date",
+      "type": "Type",
+      "partner": "Partner",
+      "status": "Status",
+      "payment": "Payment",
+      "total": "Total",
+      "createdBy": "Created by",
+      "postedAt": "Posted",
+      "supplier": "Supplier",
+      "customer": "Customer",
+      "comment": "Comment",
+      "document": "Document",
+      "product": "Product",
+      "fromCell": "From cell",
+      "toCell": "To cell",
+      "price": "Price",
+      "amount": "Amount"
+    },
+    "picker": {
+      "placeholder": "Search by SKU or name…",
+      "typeMore": "Type at least 2 characters."
+    },
+    "validation": {
+      "noLines": "Add at least one line.",
+      "supplier": "Select a supplier.",
+      "customer": "Select a customer.",
+      "targetCell": "Select a target cell.",
+      "sameCell": "The target cell must differ from the source cell."
+    },
+    "signatures": {
+      "handedOver": "Handed over",
+      "received": "Received"
+    },
+    "movements": {
+      "title": "Stock movements",
+      "empty": "No movements yet.",
+      "delta": "Change",
+      "balance": "Balance"
+    }
+  },
+  "inventory": {
+    "title": "Stocktaking {{number}}",
+    "new": "New stocktaking",
+    "start": "Start",
+    "startDescription": "Book stock of the selected area is recorded. Leave the zone empty to count the whole warehouse.",
+    "started": "Stocktaking started",
+    "backToList": "Back to stocktakings",
+    "wholeWarehouse": "Whole warehouse",
+    "progress": "Counted {{counted}} of {{total}}",
+    "uncounted": "{{count}} lines are not counted yet",
+    "noLines": "There is no stock in this area. Add the products you find.",
+    "shortage": "Shortage",
+    "surplus": "Surplus",
+    "actualFor": "Actual quantity of {{sku}} in {{cell}}",
+    "addLine": "Add product",
+    "addLineDescription": "A product found in a cell where the books show nothing.",
+    "lineAdded": "Product added",
+    "complete": "Complete",
+    "completeTitle": "Complete the stocktaking?",
+    "completeDescription": "Shortage {{shortage}} pcs will be written off and surplus {{surplus}} pcs received. Stock changes immediately.",
+    "cancel": "Cancel stocktaking",
+    "cancelTitle": "Cancel the stocktaking?",
+    "cancelDescription": "Stocktaking {{number}} will be closed without changing stock.",
+    "done": {
+      "complete": "Stocktaking completed",
+      "cancel": "Stocktaking cancelled"
+    },
+    "statuses": {
+      "in_progress": "In progress",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "fields": {
+      "number": "Number",
+      "createdAt": "Date",
+      "createdBy": "Started by",
+      "completedAt": "Completed",
+      "area": "Area",
+      "status": "Status",
+      "counted": "Counted",
+      "comment": "Comment",
+      "expected": "Book",
+      "actual": "Actual",
+      "difference": "Difference",
+      "writeOff": "Write-off",
+      "receipt": "Receipt"
+    },
+    "validation": {
+      "zone": "Leave empty or use up to 5 Latin letters or digits."
+    }
+  },
+  "batches": {
+    "tracking": "Batch tracking",
+    "trackingTypes": {
+      "none": "No batches",
+      "expiry": "Expiry date (oils, fluids, batteries)",
+      "dot": "Production date, DOT (tyres)"
+    },
+    "shelfLife": "Shelf life, days",
+    "shelfLifeValue": "shelf life {{days}} days",
+    "batch": "Batch",
+    "none": "No batch",
+    "until": "until {{date}}",
+    "dotLabel": "DOT {{code}}",
+    "expiryDate": "Expiry date",
+    "dotCode": "DOT",
+    "dotHint": "Last 4 digits on the tyre sidewall: week and year (2523 is week 25 of 2023).",
+    "validation": {
+      "expiry": "Enter the expiry date.",
+      "expired": "The expiry date has already passed.",
+      "dot": "Enter the DOT code.",
+      "dotFormat": "DOT is 4 digits: week and year, for example 2523.",
+      "dotWeek": "There is no such week in this year.",
+      "dotFuture": "The production date is in the future."
+    }
+  },
+  "layout": {
+    "navigation": "Main menu",
+    "openMenu": "Open menu"
+  }
+}
