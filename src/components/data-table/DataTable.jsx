@@ -27,7 +27,8 @@ const EMPTY_ROWS = [];
 const ARIA_SORT = { asc: "ascending", desc: "descending" };
 
 const resolve = (updater, current) => (typeof updater === "function" ? updater(current) : updater);
-const alignClass = (column) => (column.columnDef.meta?.align === "right" ? "text-right" : "");
+const cellClass = ({ columnDef: { meta } }) =>
+    cn(meta?.align === "right" && "text-right", meta?.pinned && "sticky right-0 bg-background");
 
 export default function DataTable({ columns, query, params, skeletonRows = 5 }) {
     const { t } = useTranslation();
@@ -125,7 +126,7 @@ export default function DataTable({ columns, query, params, skeletonRows = 5 }) 
         return rows.map((row) => (
             <TableRow key={row.id}>
                 {row.getAllCells().map((cell) => (
-                    <TableCell key={cell.id} className={alignClass(cell.column)}>
+                    <TableCell key={cell.id} className={cellClass(cell.column)}>
                         <table.FlexRender cell={cell} />
                     </TableCell>
                 ))}
@@ -143,7 +144,7 @@ export default function DataTable({ columns, query, params, skeletonRows = 5 }) 
                                 {group.headers.map((header) => (
                                     <TableHead
                                         key={header.id}
-                                        className={alignClass(header.column)}
+                                        className={cellClass(header.column)}
                                         aria-sort={
                                             header.column.getCanSort()
                                                 ? (ARIA_SORT[header.column.getIsSorted()] ?? "none")

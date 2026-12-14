@@ -3,6 +3,7 @@ import { useQuery } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
 import { documentsApi } from "@/api";
 import QueryState from "@/components/QueryState";
+import ViewLink from "@/components/ViewLink";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import {
     Table,
@@ -47,6 +48,9 @@ export default function ProductMovements({ product }) {
                         <TableHead className="text-right">
                             {t("documents.movements.balance")}
                         </TableHead>
+                        <TableHead className="sticky right-0 bg-card text-right">
+                            {t("references.actions")}
+                        </TableHead>
                     </TableRow>
                 </TableHeader>
                 <TableBody>
@@ -75,6 +79,12 @@ export default function ProductMovements({ product }) {
                             </TableCell>
                             <TableCell className="text-right">
                                 {formatNumber(row.balance_after)}
+                            </TableCell>
+                            <TableCell className="sticky right-0 bg-card text-right">
+                                <ViewLink
+                                    to={`/documents/${row.document}`}
+                                    name={row.document_number}
+                                />
                             </TableCell>
                         </TableRow>
                     ))}

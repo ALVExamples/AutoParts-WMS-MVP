@@ -1,4 +1,5 @@
 import { Link } from "react-router";
+import { viewColumn } from "@/components/data-table/viewColumn";
 import { formatPrice } from "@/lib/format";
 import StatusBadge from "./StatusBadge";
 import StockLevel from "./StockLevel";
@@ -49,4 +50,8 @@ export const productColumns = [
         cell: ({ getValue }) => <StatusBadge active={getValue()} />,
         meta: { labelKey: "products.columns.status", ordering: "is_active" },
     },
+    viewColumn(
+        (row) => `/products/${row.id}`,
+        (row) => row.name,
+    ),
 ];

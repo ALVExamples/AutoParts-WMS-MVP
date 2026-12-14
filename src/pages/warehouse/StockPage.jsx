@@ -4,6 +4,7 @@ import { useTranslation } from "react-i18next";
 import { warehouseApi } from "@/api";
 import DataTable from "@/components/data-table/DataTable";
 import DataTableSearch from "@/components/data-table/DataTableSearch";
+import { viewColumn } from "@/components/data-table/viewColumn";
 import { useListParams } from "@/hooks/useListParams";
 import BatchLabel from "@/components/BatchLabel";
 import { formatNumber } from "@/lib/format";
@@ -63,6 +64,10 @@ const columns = [
             align: "right",
         },
     },
+    viewColumn(
+        (row) => `/products/${row.product}`,
+        (row) => row.product_name,
+    ),
 ];
 
 export default function StockPage() {

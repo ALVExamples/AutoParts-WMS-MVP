@@ -64,8 +64,11 @@
       "title": "Below minimum stock",
       "open": "Show all",
       "none": "All products are in sufficient stock.",
-      "count": "Products below the minimum: {{count}}"
-    }
+      "count": "Products below the minimum: {{count}}",
+      "minimum": "Minimum",
+      "shortage": "Shortage"
+    },
+    "greeting": "Welcome, {{name}}! Today is {{date}}"
   },
   "roles": {
     "admin": "Administrator",
@@ -87,7 +90,8 @@
     "firstPage": "First page",
     "previousPage": "Previous page",
     "nextPage": "Next page",
-    "lastPage": "Last page"
+    "lastPage": "Last page",
+    "viewRow": "View {{name}}"
   },
   "products": {
     "searchPlaceholder": "Search by SKU, name, barcode or manufacturer",

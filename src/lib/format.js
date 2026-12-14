@@ -19,3 +19,7 @@ export function formatDate(value) {
         new Date(value),
     );
 }
+
+export function formatFullDate(value) {
+    return new Intl.DateTimeFormat(currentLocale(), { dateStyle: "full" }).format(new Date(value));
+}

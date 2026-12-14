@@ -37,9 +37,22 @@ describe("dashboard", () => {
         );
         renderApp({ user: users.manager });
 
-        const link = await screen.findByRole("link", { name: "0986494104 Brake pads" });
+        const link = await screen.findByRole("link", { name: "Brake pads" });
         expect(link).toHaveAttribute("href", "/products/7");
-        expect(link.closest("li")).toHaveTextContent("1 / 4");
+        const row = within(link.closest("tr"));
+        expect(row.getAllByRole("cell").map((cell) => cell.textContent)).toEqual([
+            "0986494104",
+            "Brake pads",
+            "Bosch",
+            "1",
+            "4",
+            "3",
+            "",
+        ]);
+        expect(row.getByRole("link", { name: "View Brake pads" })).toHaveAttribute(
+            "href",
+            "/products/7",
+        );
     });
 
     it("says when the stock is sufficient", async () => {

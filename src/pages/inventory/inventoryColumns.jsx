@@ -1,4 +1,5 @@
 import { Link } from "react-router";
+import { viewColumn } from "@/components/data-table/viewColumn";
 import { formatDate, formatNumber } from "@/lib/format";
 import InventoryStatusBadge from "./InventoryStatusBadge";
 import ZoneLabel from "./ZoneLabel";
@@ -42,4 +43,8 @@ export const inventoryColumns = [
         accessorKey: "created_by_name",
         meta: { labelKey: "inventory.fields.createdBy" },
     },
+    viewColumn(
+        (row) => `/inventory/${row.id}`,
+        (row) => row.number,
+    ),
 ];

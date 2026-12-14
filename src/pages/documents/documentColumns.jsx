@@ -1,5 +1,6 @@
 import { Link } from "react-router";
 import { hasPayment } from "shared";
+import { viewColumn } from "@/components/data-table/viewColumn";
 import NotSpecified from "@/components/NotSpecified";
 import { formatDate, formatNumber, formatPrice } from "@/lib/format";
 import DocumentStatusBadge from "./DocumentStatusBadge";
@@ -62,4 +63,8 @@ export const documentColumns = [
         accessorKey: "created_by_name",
         meta: { labelKey: "documents.fields.createdBy" },
     },
+    viewColumn(
+        (row) => `/documents/${row.id}`,
+        (row) => row.number,
+    ),
 ];
