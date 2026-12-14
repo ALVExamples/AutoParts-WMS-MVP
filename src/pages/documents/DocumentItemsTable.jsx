@@ -13,6 +13,8 @@ import BatchLabel from "@/components/BatchLabel";
 import { formatNumber, formatPrice } from "@/lib/format";
 import CellCode from "@/pages/warehouse/CellCode";
 
+const WRAPPED = "min-w-28 whitespace-normal print:min-w-0";
+
 const itemBatch = (item) => item.batch ?? (item.expiry_date || item.dot_code ? item : null);
 
 export default function DocumentItemsTable({ document, showPrice }) {
@@ -48,7 +50,7 @@ export default function DocumentItemsTable({ document, showPrice }) {
                     <TableRow key={item.id}>
                         <TableCell>{index + 1}</TableCell>
                         <TableCell>{item.product_sku}</TableCell>
-                        <TableCell>
+                        <TableCell className={WRAPPED}>
                             {item.product_name}
                             {itemBatch(item) && (
                                 <p className="text-xs text-muted-foreground">
@@ -56,11 +58,11 @@ export default function DocumentItemsTable({ document, showPrice }) {
                                 </p>
                             )}
                         </TableCell>
-                        <TableCell>
+                        <TableCell className={WRAPPED}>
                             <CellCode code={item.cell_code} /> · {item.warehouse_name}
                         </TableCell>
                         {transfer && (
-                            <TableCell>
+                            <TableCell className={WRAPPED}>
                                 <CellCode code={item.target_cell_code} /> ·{" "}
                                 {item.target_warehouse_name}
                             </TableCell>

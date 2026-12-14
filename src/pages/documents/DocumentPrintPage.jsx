@@ -14,7 +14,7 @@ function PrintView({ document }) {
     const showPrice = usePriceVisibility(document.type) && document.total_amount !== undefined;
 
     return (
-        <article className="space-y-6">
+        <article className="space-y-6 print:[&_[data-slot=badge]]:border-border print:[&_[data-slot=badge]]:text-foreground">
             <header className="flex items-baseline justify-between border-b pb-4">
                 <h1 className="text-2xl font-semibold">
                     <DocumentTypeLabel type={document.type} /> {document.number}
@@ -22,7 +22,9 @@ function PrintView({ document }) {
                 <span className="text-sm text-muted-foreground">{t("app.name")}</span>
             </header>
             <DocumentDetails document={document} interactive={false} />
-            <DocumentItemsTable document={document} showPrice={showPrice} />
+            <div className="print:[&_.font-mono]:text-xs print:[&_table]:text-xs print:[&_td]:px-1 print:[&_th]:px-1 print:[&_tfoot]:table-row-group">
+                <DocumentItemsTable document={document} showPrice={showPrice} />
+            </div>
             <footer className="grid grid-cols-2 gap-8 pt-12 text-sm">
                 <p className="border-t pt-2">{t("documents.signatures.handedOver")}</p>
                 <p className="border-t pt-2">{t("documents.signatures.received")}</p>

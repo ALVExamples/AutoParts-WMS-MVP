@@ -1,3 +1,3 @@
 export default function CellCode({ code }) {
-    return <span className="font-mono text-sm">{code}</span>;
+    return <span className="font-mono whitespace-nowrap text-sm">{code}</span>;
 }
