@@ -4,6 +4,7 @@ import { Trash2 } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { TRACKING_TYPES, isIncoming, isTransfer } from "shared";
 import FieldError from "@/components/form/FieldError";
+import IntegerField from "@/components/form/IntegerField";
 import SelectField from "@/components/form/SelectField";
 import TextField from "@/components/form/TextField";
 import { Button } from "@/components/ui/button";
@@ -75,11 +76,7 @@ export default function DocumentLine({ index, type, cells, showPrice, canRemove,
                 </div>
             )}
             <div className="md:col-span-1">
-                <TextField
-                    name={name("quantity")}
-                    label={t("warehouse.fields.quantity")}
-                    inputMode="numeric"
-                />
+                <IntegerField name={name("quantity")} label={t("warehouse.fields.quantity")} />
             </div>
             {showPrice && (
                 <div className="md:col-span-2">
@@ -106,10 +103,9 @@ export default function DocumentLine({ index, type, cells, showPrice, canRemove,
             )}
             {batchField && tracking === TRACKING_TYPES.DOT && (
                 <div className="md:col-span-3">
-                    <TextField
+                    <IntegerField
                         name={name("dot_code")}
                         label={t("batches.dotCode")}
-                        inputMode="numeric"
                         maxLength={4}
                         placeholder="2523"
                     />

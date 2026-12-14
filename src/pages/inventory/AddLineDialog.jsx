@@ -9,8 +9,8 @@ import { inventoryApi, warehouseApi } from "@/api";
 import FieldError from "@/components/form/FieldError";
 import Form from "@/components/form/Form";
 import FormRootError from "@/components/form/FormRootError";
+import IntegerField from "@/components/form/IntegerField";
 import SelectField from "@/components/form/SelectField";
-import TextField from "@/components/form/TextField";
 import { Button } from "@/components/ui/button";
 import {
     Dialog,
@@ -95,7 +95,7 @@ function AddLineForm({ count, onDone }) {
                     options={cells}
                     placeholder={t("common.select")}
                 />
-                <TextField name="actual" label={t("inventory.fields.actual")} inputMode="numeric" />
+                <IntegerField name="actual" label={t("inventory.fields.actual")} />
             </div>
             <FormRootError />
             <DialogFooter>

@@ -2,6 +2,7 @@ import { CURRENCIES } from "shared";
 import { useTranslation } from "react-i18next";
 import { partnersApi } from "@/api";
 import NotSpecified from "@/components/NotSpecified";
+import IntegerField from "@/components/form/IntegerField";
 import SelectField from "@/components/form/SelectField";
 import TextField from "@/components/form/TextField";
 import ReferencePage from "@/components/reference/ReferencePage";
@@ -16,11 +17,7 @@ function SupplierFields() {
         <>
             <TextField name="name" label={t("references.fields.name")} autoFocus />
             <div className="grid gap-4 sm:grid-cols-2">
-                <TextField
-                    name="edrpou_code"
-                    label={t("references.suppliers.edrpou")}
-                    inputMode="numeric"
-                />
+                <IntegerField name="edrpou_code" label={t("references.suppliers.edrpou")} />
                 <SelectField
                     name="currency"
                     label={t("references.suppliers.currency")}

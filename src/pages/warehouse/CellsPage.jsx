@@ -2,6 +2,7 @@ import { useTranslation } from "react-i18next";
 import { warehouseApi } from "@/api";
 import DataTableFilter from "@/components/data-table/DataTableFilter";
 import CheckboxField from "@/components/form/CheckboxField";
+import IntegerField from "@/components/form/IntegerField";
 import SelectField from "@/components/form/SelectField";
 import TextField from "@/components/form/TextField";
 import ReferencePage from "@/components/reference/ReferencePage";
@@ -27,13 +28,9 @@ function CellFields() {
                     placeholder={t("common.select")}
                 />
                 <TextField name="zone" label={t("warehouse.fields.zone")} autoFocus />
-                <TextField name="rack" label={t("warehouse.fields.rack")} inputMode="numeric" />
-                <TextField name="shelf" label={t("warehouse.fields.shelf")} inputMode="numeric" />
-                <TextField
-                    name="position"
-                    label={t("warehouse.fields.position")}
-                    inputMode="numeric"
-                />
+                <IntegerField name="rack" label={t("warehouse.fields.rack")} />
+                <IntegerField name="shelf" label={t("warehouse.fields.shelf")} />
+                <IntegerField name="position" label={t("warehouse.fields.position")} />
             </div>
             <CheckboxField name="is_active" label={t("products.status.active")} />
         </>

@@ -9,6 +9,7 @@ import { catalogApi } from "@/api";
 import CheckboxField from "@/components/form/CheckboxField";
 import Form from "@/components/form/Form";
 import FormRootError from "@/components/form/FormRootError";
+import IntegerField from "@/components/form/IntegerField";
 import SelectField from "@/components/form/SelectField";
 import TextareaField from "@/components/form/TextareaField";
 import TextField from "@/components/form/TextField";
@@ -87,11 +88,7 @@ export default function ProductForm({ product }) {
                             label={t("products.columns.salePrice")}
                             inputMode="decimal"
                         />
-                        <TextField
-                            name="min_stock"
-                            label={t("products.fields.minStock")}
-                            inputMode="numeric"
-                        />
+                        <IntegerField name="min_stock" label={t("products.fields.minStock")} />
                         <SelectField
                             name="tracking"
                             label={t("batches.tracking")}
@@ -101,11 +98,7 @@ export default function ProductForm({ product }) {
                             }))}
                         />
                         {tracking === TRACKING_TYPES.EXPIRY && (
-                            <TextField
-                                name="shelf_life_days"
-                                label={t("batches.shelfLife")}
-                                inputMode="numeric"
-                            />
+                            <IntegerField name="shelf_life_days" label={t("batches.shelfLife")} />
                         )}
                     </div>
                     <TextareaField

@@ -9,6 +9,7 @@ import { toast } from "sonner";
 import { warehouseApi } from "@/api";
 import Form from "@/components/form/Form";
 import FormRootError from "@/components/form/FormRootError";
+import IntegerField from "@/components/form/IntegerField";
 import SelectField from "@/components/form/SelectField";
 import TextField from "@/components/form/TextField";
 import { Button } from "@/components/ui/button";
@@ -65,17 +66,9 @@ function GenerateCellsForm({ onDone }) {
                     placeholder={t("common.select")}
                 />
                 <TextField name="zone" label={t("warehouse.fields.zone")} autoFocus />
-                <TextField name="racks" label={t("warehouse.generate.racks")} inputMode="numeric" />
-                <TextField
-                    name="shelves"
-                    label={t("warehouse.generate.shelves")}
-                    inputMode="numeric"
-                />
-                <TextField
-                    name="positions"
-                    label={t("warehouse.generate.positions")}
-                    inputMode="numeric"
-                />
+                <IntegerField name="racks" label={t("warehouse.generate.racks")} />
+                <IntegerField name="shelves" label={t("warehouse.generate.shelves")} />
+                <IntegerField name="positions" label={t("warehouse.generate.positions")} />
             </div>
             <p className="text-sm text-muted-foreground" aria-live="polite">
                 {t("warehouse.generate.total", {

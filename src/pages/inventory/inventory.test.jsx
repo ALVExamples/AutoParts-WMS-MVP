@@ -102,7 +102,11 @@ describe("inventory", () => {
         renderApp({ route: "/inventory/31", user: users.storekeeper });
 
         const input = await screen.findByLabelText("Actual quantity of 0986494104 in A-02-1-01");
-        await user.type(input, "1.5");
+        await user.click(input);
+        await user.paste("1.5");
+        expect(input).toHaveValue("");
+
+        await user.type(input, "12345678");
         await user.tab();
 
         expect(input).toHaveAttribute("aria-invalid", "true");

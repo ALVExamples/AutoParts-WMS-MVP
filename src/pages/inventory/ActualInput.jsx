@@ -4,7 +4,7 @@ import { useTranslation } from "react-i18next";
 import { parseActual } from "shared";
 import { toast } from "sonner";
 import { inventoryApi } from "@/api";
-import { Input } from "@/components/ui/input";
+import IntegerInput from "@/components/IntegerInput";
 import { getErrorMessage } from "@/lib/errors";
 import { inventoryKey } from "./useInventory";
 
@@ -33,12 +33,11 @@ export default function ActualInput({ countId, line }) {
     };
 
     return (
-        <Input
+        <IntegerInput
             value={text}
-            onChange={(event) => setText(event.target.value)}
+            onValueChange={setText}
             onBlur={save}
             onKeyDown={(event) => event.key === "Enter" && event.currentTarget.blur()}
-            inputMode="numeric"
             aria-label={t("inventory.actualFor", { sku: line.product_sku, cell: line.cell_code })}
             aria-invalid={invalid}
             disabled={mutation.isPending}
